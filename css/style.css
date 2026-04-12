@@ -1,7 +1,7 @@
-.body {
+body {
     height: 100vh;
     display: flex;
-    justify-content: space-around;
+    justify-content:space-around;
     align-items: center;
 }
 
@@ -11,3 +11,25 @@
     height: 90%;
     border: 1px solid black;
 }
+.c_circles{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.container .c_circle {
+    width: 40%;
+    aspect-ratio: 1/1;
+    border: 1px solid red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container .c_circle div {
+    width: 40%;
+    aspect-ratio: 1/1;
+    border: 1px solid red;
+    border-radius: 50%;
+    
+
