@@ -4,6 +4,9 @@ body {
     justify-content:space-around;
     align-items: center;
 }
+.container:nth-child(1) {
+    border: none;
+}
 
 
 .container {
@@ -41,13 +44,18 @@ body {
 .c_rectangular {
     width: 80%;
     height: 30%;
-    border: 1px solid green;
     display: flex;
     justify-content: space-around;
     align-items: center;
 }
-.c_rectangular div {
-    width: 50%;
-    height: 50%;
+.c_rectangular .ust,.alt {
+    width: 45%;
+    height: 45%;
     border: 1px solid orange;
+}
+.c_rectangular .orta {
+    width: 30%;
+    aspect-ratio: 1/1;
+    border: 1px solid orange;
+    border-radius: 100%;
 }
